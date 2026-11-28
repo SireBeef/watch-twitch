@@ -1,14 +1,2 @@
-*.exe
-*.exe~
-*.dll
-*.so
-*.dylib
-*.test
-*.out
-watch-twitch
-coverage.*
-*.coverprofile
-profile.cov
-go.work
-go.work.sum
+/target
 .env

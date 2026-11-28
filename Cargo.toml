@@ -1,0 +1,22 @@
+[package]
+name = "watch-twitch"
+version = "0.1.0"
+description = "Find a twitch stream to watch"
+authors = ["SireBeef <sui95986@gmail.com>"]
+license = "MIT"
+edition = "2024"
+
+[dependencies]
+crossterm = "0.29.0"
+ratatui = "0.30.2"
+color-eyre = "0.6.5"
+dotenv = "0.15.0"
+serde = { version = "1.0.229", features = ["derive"] }
+reqwest = { version = "0.13.5", default-features = false, features = ["blocking", "json", "query", "rustls"] }
+
+# Read the optimization guideline for more details: https://ratatui.rs/recipes/apps/release-your-app/#optimizations
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
