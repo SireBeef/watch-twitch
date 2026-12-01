@@ -3,6 +3,8 @@ mod launcher;
 mod tui;
 mod twitch;
 
+use color_eyre::Result;
+
 use crate::{
     config::ConfigStore,
     launcher::{ChatLauncher, StreamLauncher},
@@ -10,7 +12,7 @@ use crate::{
     twitch::TwitchService,
 };
 
-fn main() -> color_eyre::Result<()> {
+fn main() -> Result<()> {
     color_eyre::install()?;
     dotenv::dotenv().ok();
 
